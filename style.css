@@ -122,6 +122,16 @@ h1{font-size:clamp(3.2rem,5.95vw,5.55rem);line-height:1.1;margin:20px 0 12px;let
 /* Research interests */
 #research{padding-top:clamp(42px,3.6vw,60px);padding-bottom:54px}
 
+.research-subtitle {
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    font-style: italic;
+    color: var(--link);
+    margin-top: 16px;
+    margin-bottom: 36px;
+    line-height: 1.5;
+}
+
 .focus{display:grid;grid-template-columns:repeat(3,1fr);margin-top:36px}
 
 .focus article{padding-inline:clamp(24px,3.15vw,52px);border-left:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start}
