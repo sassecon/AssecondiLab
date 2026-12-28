@@ -66,7 +66,8 @@
     "authors": "Coniglione M., Figini S., Assecondi S",
     "doi": "10.1007/s11357-026-02381-x",
     "tags": [
-      "Cognition"
+      "Cognition",
+      "Individualization"
     ],
     "kind": "Journal article",
     "selected": false
@@ -102,7 +103,8 @@
     "authors": "Assecondi, S.",
     "doi": "10.1007/s41465-025-00342-4",
     "tags": [
-      "Cognition"
+      "Cognition",
+      "Individualization"
     ],
     "kind": "Journal article",
     "selected": true
@@ -151,6 +153,7 @@
     "doi": "10.1007/978-1-0716-4240-5_15",
     "tags": [
       "EEG",
+      "Cognition"
     ],
     "kind": "Book chapter",
     "selected": false
@@ -199,7 +202,8 @@
     "doi": "10.3389/fnagi.2022.1009262",
     "tags": [
       "Stimulation",
-      "Cognition"
+      "Cognition",
+      "Individualization"
     ],
     "kind": "Journal article",
     "selected": true
