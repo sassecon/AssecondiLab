@@ -1,4 +1,4 @@
-use strict
+"use strict";
 
 // Navigation
 const el = id => document.getElementById(id);
