@@ -1,4 +1,4 @@
-"use strict";
+use strict
 
 // Navigation
 const el = id => document.getElementById(id);
@@ -166,7 +166,7 @@ function showPapers(records) {
     const fields = ["title", "authors", "venue", "kind", "doi"];
     if (!p || fields.some(key => typeof p[key] !== "string") ||
         !Number.isInteger(p.year) || typeof p.selected !== "boolean" ||
-        !Array.isArray(p.tags) || !p.tags.every(tag => ["EEG", "Stimulation", "Cognition"].includes(tag))) {
+        !Array.isArray(p.tags) || !p.tags.every(tag => ["EEG", "Stimulation", "Cognition", "Individualization"].includes(tag))) {
       throw Error("Check the fields in entry " + (index + 1) + ".");
     }
     p.doi = p.doi.trim().replace(/^https?:\/\/(dx\.)?doi\.org\//i, "");
